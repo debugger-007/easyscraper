@@ -29,6 +29,15 @@ const STATIC_SEO_ROUTES = [
   '/zh/refund',
 ]
 
+const CSR_ONLY_ROUTES = [
+  '/clip',
+  '/zh/clip',
+  '/license',
+  '/zh/license',
+  '/payment/success',
+  '/zh/payment/success',
+]
+
 function escapeHtml(str) {
   return String(str)
     .replace(/&/g, '&amp;')
@@ -180,6 +189,20 @@ async function main() {
     const notFoundPath = path.join(distDir, '404.html')
     fs.writeFileSync(notFoundPath, notFoundHtml, 'utf-8')
     console.log(`[prerender] /404 -> ${path.relative(rootDir, notFoundPath)}`)
+
+    for (const route of CSR_ONLY_ROUTES) {
+      const lang = route.startsWith('/zh/') ? 'zh-CN' : 'en'
+      const csrHtml = cleanedTemplate
+        .replace(/<html\s+lang="[^"]*"/i, `<html lang="${lang}"`)
+        .replace(
+          /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+          '<meta name="robots" content="noindex, nofollow" />'
+        )
+      const outputPath = path.join(distDir, `${route.replace(/^\//, '')}.html`)
+      fs.mkdirSync(path.dirname(outputPath), { recursive: true })
+      fs.writeFileSync(outputPath, csrHtml, 'utf-8')
+      console.log(`[prerender] (csr) ${route} -> ${path.relative(rootDir, outputPath)}`)
+    }
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }
