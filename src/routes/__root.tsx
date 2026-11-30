@@ -101,7 +101,7 @@ function RootComponent() {
 
   return (
     <>
-      <HeadContent />
+      {typeof window !== 'undefined' && <HeadContent />}
       <div className="relative min-h-screen bg-surface text-on-surface antialiased overflow-x-clip selection:bg-secondary-container selection:text-on-secondary-container">
         <AmbientGlow />
         <div className="relative z-10 flex flex-col min-h-screen">

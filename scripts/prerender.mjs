@@ -114,7 +114,7 @@ async function main() {
 
   try {
     const entryFile = path.join(tmpDir, 'prerender-entry.js')
-    const { prerenderRoute, getChangelogFeed, getGuideSlugs } = await import(
+    const { prerenderRoute, prerenderNotFound, getChangelogFeed, getGuideSlugs } = await import(
       pathToFileURL(entryFile).href
     )
 
@@ -150,7 +150,7 @@ async function main() {
       const outputPath =
         route === '/'
           ? path.join(distDir, 'index.html')
-          : path.join(distDir, route.replace(/^\//, ''), 'index.html')
+          : path.join(distDir, `${route.replace(/^\//, '')}.html`)
 
       fs.mkdirSync(path.dirname(outputPath), { recursive: true })
       fs.writeFileSync(outputPath, html, 'utf-8')
@@ -162,6 +162,24 @@ async function main() {
         `Routes missing from public/sitemap.xml: ${missingInSitemap.join(', ')}`
       )
     }
+
+    const notFoundResult = await prerenderNotFound()
+    const notFoundHead = [
+      `  <title>${escapeHtml(notFoundResult.title)}</title>`,
+      `  <meta name="description" content="${escapeHtml(notFoundResult.description)}" />`,
+    ].join('\n')
+
+    const notFoundHtml = cleanedTemplate
+      .replace(
+        /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+        '<meta name="robots" content="noindex, nofollow" />'
+      )
+      .replace('</head>', `${notFoundHead}\n</head>`)
+      .replace('<div id="root"></div>', `<div id="root">${notFoundResult.appHtml}</div>`)
+
+    const notFoundPath = path.join(distDir, '404.html')
+    fs.writeFileSync(notFoundPath, notFoundHtml, 'utf-8')
+    console.log(`[prerender] /404 -> ${path.relative(rootDir, notFoundPath)}`)
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true })
   }

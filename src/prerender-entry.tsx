@@ -164,25 +164,24 @@ export function getGuideSlugs() {
   return Object.keys(en.guides.items)
 }
 
-export async function prerenderRoute(route: string): Promise<PrerenderRouteResult> {
-  const history = createMemoryHistory({
-    initialEntries: [route],
-  })
-
-  const router = createTanStackRouter({
-    routeTree,
-    history,
-    scrollRestoration: false,
-  })
-
+async function renderRouteHtml(route: string): Promise<string> {
+  const history = createMemoryHistory({ initialEntries: [route] })
+  const router = createTanStackRouter({ routeTree, history, scrollRestoration: false })
   await router.load()
+  return renderToString(React.createElement(RouterProvider, { router }))
+}
 
-  const appHtml = renderToString(
-    React.createElement(RouterProvider, { router })
-  )
+export async function prerenderNotFound() {
+  return {
+    title: `${en.notFound.title} | ${en.meta.siteName}`,
+    description: en.notFound.description,
+    appHtml: await renderRouteHtml('/404/not-found'),
+  }
+}
 
+export async function prerenderRoute(route: string): Promise<PrerenderRouteResult> {
   return {
     ...getSeoMetadata(route),
-    appHtml,
+    appHtml: await renderRouteHtml(route),
   }
 }
