@@ -8,7 +8,7 @@ import type { SupportedLocale } from '../i18n/types'
  * When migrating to a custom domain, update `VITE_SITE_URL` or this fallback once.
  */
 export const SITE_URL = (
-  import.meta.env.VITE_SITE_URL || 'https://easyscraper.pages.dev'
+  import.meta.env.VITE_SITE_URL || 'https://www.ewscraper.com'
 ).replace(/\/+$/, '')
 
 export const OG_IMAGE_URL = `${SITE_URL}/og-image.png`

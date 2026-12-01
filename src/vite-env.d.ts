@@ -18,7 +18,7 @@ interface ImportMetaEnv {
   readonly VITE_CHECKOUT_LIFETIME_URL?: string
 
   /**
-   * Official site origin / URL (e.g. https://easyscraper.pages.dev)
+   * Official site origin / URL (e.g. https://www.ewscraper.com)
    */
   readonly VITE_SITE_URL?: string
 

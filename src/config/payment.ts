@@ -21,11 +21,11 @@ export interface CheckoutUrls {
 export const DODO_CHECKOUT_CONFIG: Record<PaymentMode, CheckoutUrls> = {
   test: {
     monthly:
-      'https://test.checkout.dodopayments.com/buy/pdt_0Nr8dOIRnaz5hwzASF9YS?quantity=1&redirect_url=https://easyscraper.pages.dev/payment/success',
+      'https://test.checkout.dodopayments.com/buy/pdt_0Nr8dOIRnaz5hwzASF9YS?quantity=1&redirect_url=https://www.ewscraper.com/payment/success',
     yearly:
-      'https://test.checkout.dodopayments.com/buy/pdt_0NslzdbCGz7CGbGj83Akp?quantity=1&redirect_url=https://easyscraper.pages.dev/payment/success',
+      'https://test.checkout.dodopayments.com/buy/pdt_0NslzdbCGz7CGbGj83Akp?quantity=1&redirect_url=https://www.ewscraper.com/payment/success',
     lifetime:
-      'https://test.checkout.dodopayments.com/buy/pdt_0Nr8cSXRWviaMfq4VAT7o?quantity=1&redirect_url=https://easyscraper.pages.dev/payment/success',
+      'https://test.checkout.dodopayments.com/buy/pdt_0Nr8cSXRWviaMfq4VAT7o?quantity=1&redirect_url=https://www.ewscraper.com/payment/success',
   },
   live: {
     // In an open-source repository, live URLs are injected via environment variables.

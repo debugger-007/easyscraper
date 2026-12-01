@@ -58,7 +58,7 @@ export const PaymentSuccessPage: React.FC<PaymentSuccessPageProps> = ({
   const origin =
     siteOrigin ||
     import.meta.env.VITE_SITE_URL ||
-    'https://easyscraper.pages.dev'
+    'https://www.ewscraper.com'
   const licensePath = isEn ? '/license' : '/zh/license'
   const fullLicenseUrl = `${origin}${licensePath}`
 
