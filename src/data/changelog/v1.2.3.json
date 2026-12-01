@@ -1,0 +1,35 @@
+{
+  "version": "1.2.3",
+  "date": "2026-12-02",
+  "status": "released",
+  "category": "patch",
+  "headline": {
+    "en": "Migrated to Official Domain ewscraper.com",
+    "zh_CN": "正式启用新官网域名 ewscraper.com"
+  },
+  "summary": {
+    "en": "Updated official website, pricing, changelog, and Omniclip Studio bridge links to `https://ewscraper.com`, and tightened extension external messaging allowlists (`externally_connectable` and background origin checks) to the new domain for improved security.",
+    "zh_CN": "全面迁移扩展内官方主页、定价页、更新日志与 Omniclip 视频剪辑联动入口至 `https://ewscraper.com`，并收紧扩展外部通信白名单（`externally_connectable` 与后台来源校验）至新官网域名，提升跨上下文通信安全性。"
+  },
+  "extensionHighlights": [
+    {
+      "en": "Migrated to Official Domain ewscraper.com",
+      "zh_CN": "正式启用新官网域名 ewscraper.com"
+    }
+  ],
+  "items": [
+    {
+      "id": "v1.2.3-i1",
+      "group": "improvements",
+      "icon": "bell",
+      "title": {
+        "en": "Migrated to Official Domain ewscraper.com",
+        "zh_CN": "正式启用新官网域名 ewscraper.com"
+      },
+      "description": {
+        "en": "Updated official website, pricing, changelog, and Omniclip Studio bridge links to `https://ewscraper.com`, and tightened extension external messaging allowlists (`externally_connectable` and background origin checks) to the new domain for improved security.",
+        "zh_CN": "全面迁移扩展内官方主页、定价页、更新日志与 Omniclip 视频剪辑联动入口至 `https://ewscraper.com`，并收紧扩展外部通信白名单（`externally_connectable` 与后台来源校验）至新官网域名，提升跨上下文通信安全性。"
+      }
+    }
+  ]
+}
