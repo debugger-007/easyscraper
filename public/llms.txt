@@ -8,7 +8,7 @@
 - **Target Users**: E-commerce operators, market researchers, growth marketers, data analysts, content creators, educators, and developers who need structured web data or streaming media without writing Python/Playwright scripts or paying for cloud scraping credits.
 - **Store Listings**:
   - Chrome Web Store: https://chromewebstore.google.com/detail/easy-web-scraper-%E6%99%BA%E8%83%BD%E7%BD%91%E9%A1%B5%E6%95%B0%E6%8D%AE%E9%87%87%E9%9B%86/hgbfnbcinkkopmgjckiabcofoohabhbn
-  - Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/easy-web-scraper/hgbfnbcinkkopmgjckiabcofoohabhbn
+  - Microsoft Edge Add-ons: https://microsoftedge.microsoft.com/addons/detail/acgabppkegbfjejdjigcngghclnailon
 
 ## Core Capabilities
 - **No-Code Visual Web Data Scraper**: Point-and-click DOM element picker with heuristic sibling detection, auto-pagination, infinite scroll loading, and detail-page/sub-page extraction. Exports directly to Excel (`.xlsx`), `.csv`, and `.json`.
