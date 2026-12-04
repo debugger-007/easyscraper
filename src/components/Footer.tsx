@@ -1,7 +1,7 @@
 import React from 'react'
-import { Link } from '@tanstack/react-router'
+import { Link, useRouterState } from '@tanstack/react-router'
 import type { TranslationSchema } from '../locales/types'
-import { useTranslate, normalizeLocale } from '../locales'
+import { i18n, useTranslate, normalizeLocale } from '../locales'
 import { PrismLogo } from './PrismLogo'
 import {
   TELEGRAM_CHANNEL_HANDLE,
@@ -19,6 +19,12 @@ export const Footer: React.FC<FooterProps> = ({ t: propT }) => {
   const { t: hookT, locale } = useTranslate()
   const t = propT || hookT
   const isEn = normalizeLocale(locale) === 'en'
+  const pathname = useRouterState({ select: (s) => s.location.pathname })
+  const normalizedPathname = pathname === '/' ? '/' : pathname.replace(/\/+$/, '')
+  const rawSubPath = normalizedPathname.replace(/^\/(?:zh_CN|zh)(?=\/|$)/, '')
+  const subPath = rawSubPath === '/' ? '' : rawSubPath
+  const enPath = subPath || '/'
+  const zhPath = subPath ? `/zh${subPath}` : '/zh'
   const { isEdge, browser, storeUrl } = useDetectedBrowser()
   const installBtnText = isEdge ? t.footer.installBtnEdge : t.footer.installBtn
 
@@ -162,6 +168,33 @@ export const Footer: React.FC<FooterProps> = ({ t: propT }) => {
           </div>
 
           <div className="flex items-center gap-3 flex-wrap font-code-label text-[11px]">
+            <nav aria-label={t.nav.switchLanguage} className="flex items-center gap-2">
+              <Link
+                to={enPath as any}
+                hrefLang="en"
+                onClick={() => i18n.setLocale('en', true)}
+                className={`transition-colors ${
+                  isEn
+                    ? 'text-primary font-semibold'
+                    : 'text-on-surface-variant hover:text-primary'
+                }`}
+              >
+                {t.nav.languages.en}
+              </Link>
+              <span className="text-outline-variant" aria-hidden="true">/</span>
+              <Link
+                to={zhPath as any}
+                hrefLang="zh-CN"
+                onClick={() => i18n.setLocale('zh_CN', true)}
+                className={`transition-colors ${
+                  !isEn
+                    ? 'text-primary font-semibold'
+                    : 'text-on-surface-variant hover:text-primary'
+                }`}
+              >
+                {t.nav.languages.zh_CN}
+              </Link>
+            </nav>
             <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-lowest md:bg-surface-container-low text-primary font-semibold">
               <span className="w-2 h-2 rounded-full bg-primary inline-block animate-pulse" />
               <span>{t.footer.allSystemsLocal}</span>

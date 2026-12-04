@@ -887,8 +887,8 @@ export const zh_CN: TranslationSchema = {
     },
   },
   videoScraperPage: {
-    metaTitle: '全协议流媒体与视频嗅探 Chrome 扩展 | Easy Web Scraper',
-    metaDescription: '高性能浏览器视频嗅探与下载扩展：深度嗅探、解析、无损混流并导出加密分片 HLS (.m3u8)、TS 切片、Blob 流、MP4 与 WebM。基于 OPFS 直写本地磁盘，零云端中转、零内存泄漏。',
+    metaTitle: '免费视频嗅探下载插件 – M3U8/HLS 无损转 MP4 | Easy Web Scraper',
+    metaDescription: '免费 Chrome 视频嗅探下载扩展：本地自动嗅探、解密并无损合并 HLS (.m3u8)、DASH (.mpd)、TS 与 MP4 视频流，无需桌面伴侣软件与云端中转。',
     metaKeywords: '视频嗅探扩展, m3u8下载插件, HLS流媒体下载, TS切片合并, OPFS视频下载, Chrome视频爬虫, Edge视频嗅探, Manifest V3',
     breadcrumb: {
       home: '首页',
@@ -1123,8 +1123,8 @@ export const zh_CN: TranslationSchema = {
     },
   },
   webDataScraperPage: {
-    metaTitle: '免代码网页数据采集器 Chrome 官方扩展 | Easy Web Scraper',
-    metaDescription: '高速免代码网页数据抓取 Chrome 扩展。可视化点选提取表格、商品卡片与多页目录，支持无限滚动与子页钻取，通过本地 SheetJS 一键导出 Excel (.xlsx) 与 CSV，零云端中转。',
+    metaTitle: '免费免代码网页数据采集插件 – 一键导出 Excel/CSV | Easy Web Scraper',
+    metaDescription: '免费免代码 Chrome 网页爬虫扩展：可视化点选表格、商品卡片与自动翻页列表，100% 浏览器本地运行，一键导出 Excel (.xlsx) 与 CSV。',
     metaKeywords: '免代码网页爬虫, Chrome数据采集插件, 可视化网页抓取, 网页表格导出Excel, 自动翻页爬虫, SheetJS本地导出, Manifest V3扩展',
     breadcrumb: {
       home: '首页',
@@ -1331,7 +1331,7 @@ export const zh_CN: TranslationSchema = {
     },
   },
   comparePage: {
-    metaTitle: 'Easy Web Scraper 竞品对比与平替方案（2026）：对比 Instant Data Scraper、Web Scraper、Octoparse 与猫抓/Video DownloadHelper',
+    metaTitle: 'Easy Web Scraper 对比 Instant Data Scraper、Octoparse 与猫抓',
     metaDescription: '客观对比 Easy Web Scraper 与 Instant Data Scraper、Web Scraper.io、Octoparse、Video DownloadHelper 的架构差异、本地隐私保护、M3U8 视频嗅探与定价，帮助您按场景做出最佳选择。',
     metaKeywords: 'Instant Data Scraper 替代, Web Scraper 替代, Octoparse 平替, 八爪鱼平替, Video DownloadHelper 替代, Chrome 网页爬虫插件对比, M3U8 视频下载插件对比',
     breadcrumb: {
@@ -1551,7 +1551,7 @@ export const zh_CN: TranslationSchema = {
     },
   },
   faqPage: {
-    metaTitle: 'Easy Web Scraper 常见问题 FAQ — 网页采集、M3U8 视频嗅探、本地隐私与定价解答',
+    metaTitle: 'Easy Web Scraper 常见问题 FAQ – 网页采集、M3U8 下载与隐私',
     metaDescription: 'Easy Web Scraper 官方结构化问答知识库：覆盖免代码 Excel/CSV 网页采集、HLS/M3U8/DASH 流媒体嗅探与无损剪辑、100% 本地 OPFS 隐私架构、支持浏览器及 Pro/终身买断授权说明。',
     metaKeywords: 'Easy Web Scraper 常见问题, Chrome 爬虫插件 FAQ, M3U8 视频嗅探教程, 本地隐私爬虫, OPFS 媒体库, Easy Web Scraper 定价与退款',
     breadcrumb: {
@@ -1691,7 +1691,7 @@ export const zh_CN: TranslationSchema = {
       'scrape-website-to-excel': {
         slug: 'scrape-website-to-excel',
         shortTitle: '网页数据一键抓取导出 Excel',
-        metaTitle: '免代码教程：如何用免费 Chrome 插件抓取任意网页表格并导出 Excel / CSV（2026）',
+        metaTitle: '如何免费抓取网页表格并导出 Excel / CSV（Chrome 插件教程）',
         metaDescription: '手把手教你使用 100% 本地运行的免费 Chrome 扩展 Easy Web Scraper，免代码可视化点选商品列表、自动翻页与无限滚动页面，一键导出干净的 Excel (.xlsx) 或 CSV 文件。',
         metaKeywords: '网页表格导出Excel, Chrome 网页爬虫插件教程, 免代码抓取网页数据, 自动翻页采集插件, 免费网页采集工具',
         pillBadge: '免代码采集实战教程',
@@ -1745,7 +1745,7 @@ export const zh_CN: TranslationSchema = {
       'download-m3u8-video-chrome': {
         slug: 'download-m3u8-video-chrome',
         shortTitle: 'Chrome 免伴侣软件下载 M3U8 视频',
-        metaTitle: '教程：如何在 Chrome 中免装伴侣软件嗅探合并 M3U8 / HLS 视频流为 MP4（2026）',
+        metaTitle: '如何在 Chrome 中免费下载 M3U8 / HLS 视频并合并 MP4',
         metaDescription: '详细演示如何用 Easy Web Scraper 在 Chrome / Edge 浏览器内直接嗅探 HLS (.m3u8)、DASH (.mpd) 与 AES-128 加密视频流，通过 OPFS 本地无损合并为 MP4 并在线剪辑。',
         metaKeywords: 'Chrome 下载 M3U8 视频, HLS 视频流嗅探插件, M3U8 合并 MP4, 免伴侣程序视频下载插件, AES-128 解密下载',
         pillBadge: '流媒体嗅探实战教程',
@@ -1798,7 +1798,7 @@ export const zh_CN: TranslationSchema = {
       'scrape-behind-login-chrome': {
         slug: 'scrape-behind-login-chrome',
         shortTitle: '免传 Cookie 抓取登录后页面',
-        metaTitle: '隐私安全教程：如何在 Chrome 中抓取需登录的后台/会员页面且不上传 Cookie（2026）',
+        metaTitle: '如何在 Chrome 中安全抓取需登录页面（不上传 Cookie 教程）',
         metaDescription: '教您如何用 100% 本地运行的 Chrome 扩展安全提取需登录的 SaaS 后台、企业内网与会员目录数据，绝不向第三方云服务器上传账号密码或登录 Cookie。',
         metaKeywords: '抓取需要登录的网页, 不上传 Cookie 爬虫插件, 本地隐私网页采集, 企业内网数据采集 Chrome 扩展, SaaS 后台数据导出',
         pillBadge: '本地隐私采集教程',

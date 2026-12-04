@@ -887,8 +887,8 @@ export const en: LocaleDictionary = {
     },
   },
   videoScraperPage: {
-    metaTitle: 'Video Scraper & Stream Sniffer Chrome Extension | Easy Web Scraper',
-    metaDescription: 'High-performance browser extension to sniff, inspect, re-mux, and download encrypted/fragmented HLS (.m3u8), TS chunks, Blob streams, MP4, and WebM without server relays or quality loss.',
+    metaTitle: 'Video Scraper Extension – Free M3U8/HLS to MP4 (Chrome)',
+    metaDescription: 'Free Chrome video scraper extension to sniff, decrypt, and merge HLS (.m3u8), DASH (.mpd), TS, and MP4 streams locally—no companion app or cloud relay.',
     metaKeywords: 'video scraper chrome extension, stream sniffer, hls m3u8 downloader, ts chunk merger, opfs video downloader, dash stream sniffer, chrome edge manifest v3',
     breadcrumb: {
       home: 'Home',
@@ -1123,8 +1123,8 @@ export const en: LocaleDictionary = {
     },
   },
   webDataScraperPage: {
-    metaTitle: 'No-Code Web Data Scraper Chrome Extension | Easy Web Scraper',
-    metaDescription: 'High-speed no-code website data scraper Chrome extension. Extract tabular catalogs, nested cards, and paginated dynamic web pages directly into Excel and CSV without cloud relays.',
+    metaTitle: 'Free Web Data Scraper Chrome Extension – Export Excel & CSV',
+    metaDescription: 'Free no-code web data scraper Chrome extension. Point-and-click to extract tables, cards, and paginated lists into Excel (.xlsx) or CSV—100% local.',
     metaKeywords: 'no-code web data scraper, chrome extension web scraper, visual web scraper, html table to excel, auto pagination scraper, sheetjs local export, manifest v3 scraper',
     breadcrumb: {
       home: 'Home',
@@ -1331,7 +1331,7 @@ export const en: LocaleDictionary = {
     },
   },
   comparePage: {
-    metaTitle: 'Easy Web Scraper vs Alternatives (2026): Instant Data Scraper, Web Scraper.io, Octoparse & Video DownloadHelper',
+    metaTitle: 'Easy Web Scraper vs Instant Data Scraper, Octoparse & More',
     metaDescription: 'Objective side-by-side comparison of Easy Web Scraper against Instant Data Scraper, Web Scraper.io, Octoparse, and Video DownloadHelper—covering local privacy, pricing, auto-pagination, HLS/M3U8 video sniffing, and best-fit use cases.',
     metaKeywords: 'Instant Data Scraper alternative, Web Scraper io alternative, Octoparse alternative, Video DownloadHelper alternative, Chrome web scraper comparison, local-first web scraper',
     breadcrumb: {
@@ -1551,7 +1551,7 @@ export const en: LocaleDictionary = {
     },
   },
   faqPage: {
-    metaTitle: 'Easy Web Scraper FAQ — Web Scraping, M3U8 Video Sniffing, Local Privacy & Pricing',
+    metaTitle: 'Easy Web Scraper FAQ – Scraping, M3U8 Video & Privacy',
     metaDescription: 'Clear, concise answers to frequently asked questions about Easy Web Scraper: no-code Excel/CSV scraping, HLS/M3U8/DASH video sniffing, 100% local OPFS privacy, Manifest V3 compatibility, and Pro/Lifetime licensing.',
     metaKeywords: 'Easy Web Scraper FAQ, Chrome web scraper questions, M3U8 video downloader FAQ, local-first scraper privacy, OPFS media vault, Easy Web Scraper pricing',
     breadcrumb: {
@@ -1691,7 +1691,7 @@ export const en: LocaleDictionary = {
       'scrape-website-to-excel': {
         slug: 'scrape-website-to-excel',
         shortTitle: 'Scrape Any Website to Excel',
-        metaTitle: 'How to Scrape Any Website to Excel (.xlsx) or CSV in Chrome Free (2026 Guide)',
+        metaTitle: 'How to Scrape Website Data to Excel or CSV Free (Chrome)',
         metaDescription: 'Step-by-step guide to scraping web tables, product catalogs, auto-pagination, and infinite scroll lists directly into Excel (.xlsx) or CSV using a free, 100% local Chrome extension—no coding required.',
         metaKeywords: 'how to scrape website to excel, scrape website to csv chrome extension, free web scraper to excel, no-code data scraping chrome, export html table to xlsx',
         pillBadge: 'No-Code Data Scraping Guide',
@@ -1745,7 +1745,7 @@ export const en: LocaleDictionary = {
       'download-m3u8-video-chrome': {
         slug: 'download-m3u8-video-chrome',
         shortTitle: 'Download M3U8 / HLS Videos in Chrome',
-        metaTitle: 'How to Download M3U8 / HLS Streaming Videos in Chrome Without a Companion App (2026)',
+        metaTitle: 'How to Download M3U8 / HLS Videos to MP4 in Chrome (Free)',
         metaDescription: 'Learn how to sniff, decrypt AES-128 segments, merge HLS (.m3u8) and MPEG-DASH (.mpd) streams into MP4, and trim clips locally inside Chrome or Edge using OPFS—no desktop companion software required.',
         metaKeywords: 'how to download m3u8 video in chrome, hls stream downloader chrome extension, m3u8 to mp4 without companion app, aes-128 m3u8 downloader, video scraper chrome',
         pillBadge: 'Streaming Media Guide',
@@ -1798,7 +1798,7 @@ export const en: LocaleDictionary = {
       'scrape-behind-login-chrome': {
         slug: 'scrape-behind-login-chrome',
         shortTitle: 'Scrape Behind Login Pages Locally',
-        metaTitle: 'How to Scrape Data Behind a Login Page in Chrome Without Uploading Cookies (2026)',
+        metaTitle: 'How to Scrape Behind a Login in Chrome (Local & Private)',
         metaDescription: 'Safely extract tables and reports from password-protected portals, SaaS dashboards, and member directories using a 100% local Chrome extension—never export session cookies or passwords to cloud scrapers.',
         metaKeywords: 'scrape behind login chrome extension, scrape password protected website locally, web scraper without uploading cookies, local-first chrome scraper, intranet data scraper',
         pillBadge: 'Local-First Privacy Guide',
