@@ -179,7 +179,8 @@ export interface TranslationSchema {
     title: string;
     description: string;
     architectureLabel: string;
-    learnMore: string;
+    learnMoreDataScraper: string;
+    learnMoreVideoScraper: string;
     cards: Array<{
       icon: string;
       tag: string;

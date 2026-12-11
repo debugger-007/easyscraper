@@ -246,7 +246,8 @@ export const en: LocaleDictionary = {
     title: 'Built for Precision, Engineered for Local Speed',
     description: 'Designed for developers, growth teams, and data analysts who demand high-speed extraction without maintaining brittle cloud infrastructure.',
     architectureLabel: 'Architecture Feature',
-    learnMore: 'Learn more',
+    learnMoreDataScraper: 'Explore Data Scraper',
+    learnMoreVideoScraper: 'Explore Video Scraper',
     cards: [
       {
         icon: 'ads_click',

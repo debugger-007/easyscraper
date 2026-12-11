@@ -246,7 +246,8 @@ export const zh_CN: TranslationSchema = {
     title: '为精准采集而生，为本地极速而造',
     description: '专为极客、技术人员、增长工程师及数据分析师打造的高吞吐量抓取神器，彻底告别脆弱昂贵的云端爬虫集群。',
     architectureLabel: '架构特性',
-    learnMore: '了解更多',
+    learnMoreDataScraper: '了解数据采集',
+    learnMoreVideoScraper: '了解视频嗅探',
     cards: [
       {
         icon: 'ads_click',

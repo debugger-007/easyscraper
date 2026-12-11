@@ -83,7 +83,11 @@ export const FeatureGrid: React.FC<FeatureGridProps> = ({ t: propT }) => {
               params={isEn ? undefined : { lang: 'zh' }}
               className="inline-flex items-center gap-1 text-primary font-semibold hover:underline shrink-0"
             >
-              <span>{t.features.learnMore}</span>
+              <span>
+                {targetPath === '/features/video-scraper'
+                  ? t.features.learnMoreVideoScraper
+                  : t.features.learnMoreDataScraper}
+              </span>
               <ArrowUpRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           )}
