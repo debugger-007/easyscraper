@@ -515,6 +515,7 @@ export const zh_CN: TranslationSchema = {
           { label: '视频流嗅探', href: '/zh/features/video-scraper' },
           { label: '网页导出 Excel', href: '/zh/guides/scrape-website-to-excel' },
           { label: 'M3U8 视频下载', href: '/zh/guides/download-m3u8-video-chrome' },
+          { label: 'Blob 视频下载', href: '/zh/guides/download-blob-video-chrome' },
           { label: '登录页数据采集', href: '/zh/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1847,6 +1848,63 @@ export const zh_CN: TranslationSchema = {
         ],
         ctaTitle: '零云端暴露，安全采集已登录后台数据',
         ctaDescription: '让 Cookie、二次验证会话与核心业务数据 100% 留在您自己的电脑上。',
+      },
+      'download-blob-video-chrome': {
+        slug: 'download-blob-video-chrome',
+        shortTitle: 'Chrome 下载 Blob 视频教程',
+        metaTitle: '如何在 Chrome 中免费下载 Blob 加密与内嵌视频流',
+        metaDescription: '详解为什么 blob:https:// 视频链接无法直接另存为，以及如何用免费 Chrome 扩展免伴侣软件自动嗅探底层 HLS/M3U8、DASH 与 MSE 流并本地无损合并为 MP4。',
+        metaKeywords: 'chrome 下载 blob 视频, blob 链接怎么下载, mse 视频嗅探插件, 网页内嵌视频下载, chrome 视频嗅探扩展',
+        pillBadge: 'Blob / MSE 流媒体教程',
+        title: '如何在 Chrome 中免费嗅探并下载 Blob（blob:https://）内嵌视频',
+        summary: '网页中以 blob:https:// 开头的视频地址并非真实文件，而是浏览器通过 Media Source Extensions (MSE) 在内存中临时拼接的媒体缓冲区，因此右键“另存为”或直接复制链接都会失效。Easy Web Scraper 可在 Chrome 本地自动嗅探底层 HLS (.m3u8)、MPEG-DASH (.mpd) 或 MSE 分片流，并通过 OPFS 无损合并为 MP4。',
+        readingTime: '3 分钟阅读',
+        difficulty: '新手友好 · 免伴侣软件',
+        highlights: [
+          '彻底讲清为什么 blob: 链接无法右键另存为或在地址栏直接打开',
+          '被动嗅探底层 HLS (.m3u8)、DASH (.mpd) 与 MSE 内存流分片',
+          '基于 OPFS 直写本地磁盘合并多 GB 视频，零水印、免装桌面伴侣软件',
+        ],
+        steps: [
+          {
+            title: '打开包含 blob: 视频的网页并点击播放',
+            description: 'blob:https:// 链接是在视频播放时由前端 JavaScript 通过 MSE 动态生成的。在 Chrome 或 Edge 中打开目标网页并播放 2–3 秒，让播放器开始请求真实的清单文件或媒体分片。',
+            tip: '建议先在网页播放器中手动切换至 1080p 或最高清晰度，扩展会立即捕获对应高码率流。',
+          },
+          {
+            title: '打开 Easy Web Scraper 的视频与流媒体嗅探面板',
+            description: '点击浏览器工具栏的 Easy Web Scraper 图标并切换到视频嗅探面板。扩展会实时分析当前标签页的网络请求与 MSE 缓冲区，自动识别底层 .m3u8 播放列表、.mpd 清单或 MP4/WebM 媒体轨，并标注分辨率与体积。',
+          },
+          {
+            title: '点击本地下载并无损合并（OPFS 媒体库）',
+            description: '选择识别到的视频流并点击本地下载合并。扩展会在当前浏览器会话内并发拉取分片（自动继承已登录 Cookie 与 Referer），遇到标准 AES-128 加密自动解密，并将数据直写 OPFS 沙盒磁盘，避免内存溢出崩溃。',
+            tip: '全程无需安装外部 FFmpeg 命令行或桌面伴侣软件，完全在浏览器沙盒内完成。',
+          },
+          {
+            title: '导出无损 MP4 或在 Omniclip Studio 中本地剪辑',
+            description: '合并完成后可直接将无损 MP4 保存到本地下载目录；如需截取片段，也可直接在内置的 Omniclip Studio（Pro）中本地裁剪起止时间与画面后再导出。',
+          },
+        ],
+        faqs: [
+          {
+            q: '为什么视频地址是 blob:https:// 开头，而且无法直接另存为下载？',
+            a: '因为 blob:https:// 并不是服务器上的单一视频文件，而是浏览器通过 Media Source Extensions (MSE) 接口在内存中动态创建的临时指针，前端脚本会不断把 HLS (.m3u8) 或 DASH (.mpd) 分片喂给这个缓冲区，所以右键另存为或新标签页打开都会失败。',
+          },
+          {
+            q: '课程平台或在线研讨会页面里的内嵌 Blob 视频也能下载吗？',
+            a: '可以。只要页面采用标准的未加密或 AES-128 加密 HLS/DASH/MSE 流媒体播放器，Easy Web Scraper 都能在您已登录的 Chrome/Edge 标签页内直接捕获底层分片并合并，且无需向任何服务器上传 Cookie。',
+          },
+          {
+            q: '下载合并 Blob / MSE 视频需要额外安装桌面伴侣软件或 FFmpeg 吗？',
+            a: '不需要。不同于传统扩展必须搭配外部桌面伴侣程序，Easy Web Scraper 直接利用浏览器原生的 Web Workers 与 OPFS 私有文件系统在本地完成并发拉取、解密与 MP4 无损封装。',
+          },
+          {
+            q: '支持绕过 Netflix、Disney+ 等平台的 Widevine / FairPlay DRM 吗？',
+            a: '不支持。Easy Web Scraper 严格遵守 Widevine 与 FairPlay DRM 版权保护规范，仅适用于标准未加密或 AES-128 加密的 HLS、DASH 与 MSE 流媒体、已授权课程存档及开发者媒体调试。',
+          },
+        ],
+        ctaTitle: '100% 本地捕获并无损合并 Blob、HLS 与 DASH 视频',
+        ctaDescription: '免费安装 Easy Web Scraper Chrome / Edge 扩展——免伴侣软件、无水印、零云端上传。',
       },
     },
   },

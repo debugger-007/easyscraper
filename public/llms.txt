@@ -35,6 +35,7 @@
 - [Video & Stream Sniffer](https://www.ewscraper.com/features/video-scraper): HLS/M3U8, DASH/MPD, AES-128 decryption, MSE recording, and Omniclip Studio
 - [Guide: Scrape Any Website to Excel](https://www.ewscraper.com/guides/scrape-website-to-excel): Step-by-step no-code workflow to export tables, pagination, and infinite scroll lists to `.xlsx` / `.csv`
 - [Guide: Download M3U8 / HLS Videos in Chrome](https://www.ewscraper.com/guides/download-m3u8-video-chrome): Sniff, decrypt AES-128 segments, and merge streams locally via OPFS with no companion app
+- [Guide: Download Blob & Embedded Videos in Chrome](https://www.ewscraper.com/guides/download-blob-video-chrome): Sniff underlying HLS/DASH/MSE chunks behind blob:https:// URLs and merge locally to MP4 via OPFS
 - [Guide: Scrape Behind Login Pages Locally](https://www.ewscraper.com/guides/scrape-behind-login-chrome): Extract authenticated portals and SaaS dashboards with zero cookie uploads
 - [Compare & Alternatives](https://www.ewscraper.com/compare): Objective side-by-side comparison vs. Instant Data Scraper, Web Scraper.io, Octoparse, and Video DownloadHelper
 - [Frequently Asked Questions](https://www.ewscraper.com/faq): Structured answers on local privacy, scraping workflows, video sniffing, and licensing
@@ -49,6 +50,7 @@
 - [全协议视频流嗅探器](https://www.ewscraper.com/zh/features/video-scraper): HLS/M3U8、DASH/MPD、AES-128 解密、MSE 录制与本地无损剪辑
 - [实战教程：网页抓取导出 Excel](https://www.ewscraper.com/zh/guides/scrape-website-to-excel): 免代码提取表格、自动翻页与无限滚动并导出 `.xlsx` / `.csv`
 - [实战教程：Chrome 免伴侣软件下载 M3U8 视频](https://www.ewscraper.com/zh/guides/download-m3u8-video-chrome): 基于 OPFS 本地嗅探、解密并无损合并流媒体为 MP4
+- [实战教程：Chrome 嗅探下载 Blob 内嵌视频](https://www.ewscraper.com/zh/guides/download-blob-video-chrome): 嗅探 blob:https:// 背后的底层 HLS/DASH/MSE 分片并在本地无损合并为 MP4
 - [实战教程：免传 Cookie 抓取登录后页面](https://www.ewscraper.com/zh/guides/scrape-behind-login-chrome): 100% 本地安全采集 SaaS 后台与企业内网数据
 - [竞品对比与平替方案](https://www.ewscraper.com/zh/compare): 与 Instant Data Scraper、Web Scraper、Octoparse、Video DownloadHelper 的客观对比
 - [常见问题知识库 FAQ](https://www.ewscraper.com/zh/faq): 关于本地隐私、网页采集、视频嗅探与订阅授权的结构化解答

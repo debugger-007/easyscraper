@@ -1081,9 +1081,16 @@ export interface TranslationSchema {
       ctaCompare: string;
     };
     items: Record<
-      'scrape-website-to-excel' | 'download-m3u8-video-chrome' | 'scrape-behind-login-chrome',
+      | 'scrape-website-to-excel'
+      | 'download-m3u8-video-chrome'
+      | 'scrape-behind-login-chrome'
+      | 'download-blob-video-chrome',
       {
-        slug: 'scrape-website-to-excel' | 'download-m3u8-video-chrome' | 'scrape-behind-login-chrome';
+        slug:
+          | 'scrape-website-to-excel'
+          | 'download-m3u8-video-chrome'
+          | 'scrape-behind-login-chrome'
+          | 'download-blob-video-chrome';
         shortTitle: string;
         metaTitle: string;
         metaDescription: string;

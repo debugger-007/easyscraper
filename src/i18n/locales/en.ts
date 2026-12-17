@@ -515,6 +515,7 @@ export const en: LocaleDictionary = {
           { label: 'Video Stream Sniffer', href: '/features/video-scraper' },
           { label: 'Scrape to Excel', href: '/guides/scrape-website-to-excel' },
           { label: 'Download M3U8 Video', href: '/guides/download-m3u8-video-chrome' },
+          { label: 'Download Blob Video', href: '/guides/download-blob-video-chrome' },
           { label: 'Scrape Behind Login', href: '/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1847,6 +1848,63 @@ export const en: LocaleDictionary = {
         ],
         ctaTitle: 'Scrape Authenticated Pages With Zero Cloud Exposure',
         ctaDescription: 'Keep your cookies, 2FA sessions, and business data 100% on your own machine with Easy Web Scraper.',
+      },
+      'download-blob-video-chrome': {
+        slug: 'download-blob-video-chrome',
+        shortTitle: 'Download Blob Videos in Chrome',
+        metaTitle: 'How to Download Blob & Embedded Videos in Chrome (Free)',
+        metaDescription: 'Learn why blob:https:// video links cannot be saved directly and how to sniff, merge, and download Blob/MSE/HLS/DASH videos to MP4 locally in Chrome—no companion app.',
+        metaKeywords: 'how to download blob video chrome, download blob url video, mse video downloader chrome extension, chrome video sniffer, embedded video downloader no companion app',
+        pillBadge: 'Blob & MSE Video Guide',
+        title: 'How to Download Blob (blob:https://) & Embedded Streaming Videos in Chrome',
+        summary: 'You cannot right-click and save a blob:https:// video URL because it points to a temporary in-memory MediaSource (MSE) buffer rather than a single file. Easy Web Scraper passively intercepts the underlying HLS (.m3u8), MPEG-DASH (.mpd), or MSE media chunks inside Chrome and merges them locally into a lossless MP4 via OPFS.',
+        readingTime: '3 min read',
+        difficulty: 'Beginner · No Companion App',
+        highlights: [
+          'Explains why blob: URLs fail with right-click Save As and DevTools copy-link',
+          'Passively sniffs underlying HLS (.m3u8), DASH (.mpd), and MSE video buffers',
+          'Merges multi-GB streams locally via OPFS with zero watermarks or desktop apps',
+        ],
+        steps: [
+          {
+            title: 'Open the page with the blob: video and press Play',
+            description: 'Blob URLs (blob:https://...) are generated dynamically by JavaScript Media Source Extensions (MSE) when playback begins. Open the webpage in Chrome or Edge and play the video for 2–3 seconds so the player requests the real manifest or media segments.',
+            tip: 'Switch the video player to 1080p or your highest preferred quality before capturing so the top-bitrate stream is detected immediately.',
+          },
+          {
+            title: 'Open Easy Web Scraper’s Video & Media Sniffer panel',
+            description: 'Click the Easy Web Scraper icon in your toolbar and switch to the Video & Media Sniffer tab. The extension inspects network requests and MSE buffers in your active tab, surfacing the true .m3u8 playlist, .mpd manifest, or direct MP4/WebM tracks with resolution and size badges.',
+          },
+          {
+            title: 'Click Download & Merge Locally (OPFS Vault)',
+            description: 'Select the detected stream and click Download & Merge Locally. Segments are fetched concurrently using your browser’s active session and Referer headers, decrypted automatically if standard AES-128, and written straight to OPFS disk storage without tab RAM crashes.',
+            tip: 'No external FFmpeg CLI or desktop companion app is required—everything runs natively inside your Chromium sandbox.',
+          },
+          {
+            title: 'Export lossless MP4 or trim clips in Omniclip Studio',
+            description: 'Save the remuxed MP4 straight to your Downloads folder with zero quality loss, or open it in Omniclip Studio (Pro) to trim start/end timestamps and crop frames locally before exporting.',
+          },
+        ],
+        faqs: [
+          {
+            q: 'Why does a video URL start with blob:https:// and why can’t I download it directly?',
+            a: 'A blob:https:// URL is not a real downloadable file on a server—it is a temporary in-memory pointer created by the browser’s Media Source Extensions (MSE) API while JavaScript feeds small HLS (.m3u8) or DASH (.mpd) chunks into the player. That is why right-click Save As or pasting the blob: link into a new tab fails.',
+          },
+          {
+            q: 'Can Easy Web Scraper download embedded Blob videos from course platforms or webinars?',
+            a: 'Yes. For standard unencrypted or AES-128 HLS/DASH/MSE embedded players, Easy Web Scraper captures the underlying stream segments directly inside your authenticated Chrome or Edge tab without exporting session cookies.',
+          },
+          {
+            q: 'Do I need to install a separate companion app or FFmpeg to merge Blob/MSE streams?',
+            a: 'No. Unlike legacy downloaders that require an external desktop Companion App, Easy Web Scraper performs concurrent segment fetching, AES-128 decryption, and lossless MP4 remuxing natively inside Chrome using Web Workers and OPFS.',
+          },
+          {
+            q: 'Does Easy Web Scraper bypass Widevine or FairPlay DRM on Netflix or Disney+?',
+            a: 'No. Easy Web Scraper respects Widevine and FairPlay DRM protections and copyright rules. It is designed for standard unencrypted or AES-128 HLS, DASH, and MSE streams, authorized course archiving, and media debugging.',
+          },
+        ],
+        ctaTitle: 'Capture & Merge Blob, HLS & DASH Videos 100% Locally',
+        ctaDescription: 'Install Easy Web Scraper free for Chrome or Edge—no desktop companion app, no watermarks, and zero cloud uploads.',
       },
     },
   },
