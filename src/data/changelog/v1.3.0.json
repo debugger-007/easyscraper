@@ -1,0 +1,95 @@
+{
+  "version": "1.3.0",
+  "date": "2026-12-17",
+  "status": "released",
+  "category": "minor",
+  "headline": {
+    "en": "Built-in Web Ad Blocker for More Accurate Media Sniffing & Visual Element Picker & Custom Filter Rules",
+    "zh_CN": "内置网页广告拦截，赋能更精准的媒体资源嗅探与可视化元素屏蔽器与自定义过滤规则"
+  },
+  "summary": {
+    "en": "Added an out-of-the-box ad and tracker blocker that filters out ad scripts, pre-roll ad streams, promotional frames, and tracking requests before and during media sniffing—making captured video and image lists cleaner and more accurate. Core Ad Blocking, Privacy & Trackers, and Annoyances & Popups rulesets are enabled by default, with a quick per-site toggle in both the side panel and popup (plus a refresh hint) and real-time per-tab and total blocked counts.",
+    "zh_CN": "新增开箱即用的网页广告与追踪拦截能力，在媒体嗅探前及嗅探过程中自动过滤广告脚本、贴片广告流、推广框架与追踪请求，让捕获的视频与图片列表更纯净、更精准。默认启用「核心广告拦截」「隐私追踪拦截」与「干扰弹窗拦截」三套规则集，支持在侧边栏与弹窗一键切换当前站点开关（并提示是否刷新页面以完整生效），实时展示本页及累计拦截计数。"
+  },
+  "extensionHighlights": [
+    {
+      "en": "Built-in Web Ad Blocker for More Accurate Media Sniffing",
+      "zh_CN": "内置网页广告拦截，赋能更精准的媒体资源嗅探"
+    },
+    {
+      "en": "Visual Element Picker & Custom Filter Rules",
+      "zh_CN": "可视化元素屏蔽器与自定义过滤规则"
+    },
+    {
+      "en": "On-Player \"Buffer on Play\" Pill & Per-Site Auto-Buffer",
+      "zh_CN": "视频悬浮「边播边缓存」与站点级自动缓存"
+    }
+  ],
+  "items": [
+    {
+      "id": "v1.3.0-f1",
+      "group": "features",
+      "icon": "sparkles",
+      "title": {
+        "en": "Built-in Web Ad Blocker for More Accurate Media Sniffing",
+        "zh_CN": "内置网页广告拦截，赋能更精准的媒体资源嗅探"
+      },
+      "description": {
+        "en": "Added an out-of-the-box ad and tracker blocker that filters out ad scripts, pre-roll ad streams, promotional frames, and tracking requests before and during media sniffing—making captured video and image lists cleaner and more accurate. Core Ad Blocking, Privacy & Trackers, and Annoyances & Popups rulesets are enabled by default, with a quick per-site toggle in both the side panel and popup (plus a refresh hint) and real-time per-tab and total blocked counts.",
+        "zh_CN": "新增开箱即用的网页广告与追踪拦截能力，在媒体嗅探前及嗅探过程中自动过滤广告脚本、贴片广告流、推广框架与追踪请求，让捕获的视频与图片列表更纯净、更精准。默认启用「核心广告拦截」「隐私追踪拦截」与「干扰弹窗拦截」三套规则集，支持在侧边栏与弹窗一键切换当前站点开关（并提示是否刷新页面以完整生效），实时展示本页及累计拦截计数。"
+      }
+    },
+    {
+      "id": "v1.3.0-f2",
+      "group": "features",
+      "icon": "mouse-pointer",
+      "title": {
+        "en": "Visual Element Picker & Custom Filter Rules",
+        "zh_CN": "可视化元素屏蔽器与自定义过滤规则"
+      },
+      "description": {
+        "en": "Launch the interactive element picker directly on any webpage to hide individual or similar unwanted elements in one click, and manage site allowlists, custom filter rules with syntax validation warnings, and per-tab block logs (with one-click rule copying and domain allowlisting) from Settings.",
+        "zh_CN": "支持在任意网页一键启动交互式元素屏蔽器（支持「仅屏蔽此元素」与「屏蔽同类元素」模式），同时在配置中心提供站点白名单管理、多行自定义过滤规则编辑、语法校验告警及当前标签页拦截日志（支持一键复制规则或放行域名）。"
+      }
+    },
+    {
+      "id": "v1.3.0-f3",
+      "group": "features",
+      "icon": "sparkles",
+      "title": {
+        "en": "On-Player \"Buffer on Play\" Pill & Per-Site Auto-Buffer",
+        "zh_CN": "视频悬浮「边播边缓存」与站点级自动缓存"
+      },
+      "description": {
+        "en": "Added a lightweight floating \"Buffer on Play\" toggle directly on webpage video players for instant stream buffering control, along with a per-site Auto-Buffer switch in the media drawer header (with a confirm-and-reload flow) so favorite sites buffer automatically without manual connection.",
+        "zh_CN": "在网页视频播放器右上角新增轻量悬浮「边播边缓存」开关，支持随手开启或暂停流媒体缓冲；同时在悬浮抽屉播放区顶部新增站点级自动缓存开关（支持确认并刷新生效），常用网站无需每次手动连接即可自动捕获视频流。"
+      }
+    },
+    {
+      "id": "v1.3.0-i1",
+      "group": "improvements",
+      "icon": "sparkles",
+      "title": {
+        "en": "Upgraded On-Page Floating Drawer (Wide View & Cleaner Layout)",
+        "zh_CN": "网页悬浮抽屉全新升级（宽屏切换与界面精简）"
+      },
+      "description": {
+        "en": "Added a one-click Expand / Compact view toggle to the on-page floating drawer for easier inspection of media streams and extracted content, streamlined drawer tabs by hiding developer-only log panels in production builds, and improved active stream sorting and card clarity.",
+        "zh_CN": "在网页悬浮抽屉右上角新增「宽屏 / 紧凑视图」一键切换按钮，方便更舒适地查看媒体流列表与提取结果；精简正式环境下的抽屉标签页结构（移除调试日志面板干扰），并优化活跃视频流排序与卡片信息展示。"
+      }
+    },
+    {
+      "id": "v1.3.0-i2",
+      "group": "improvements",
+      "icon": "sparkles",
+      "title": {
+        "en": "Cleaner Media Sniffing Results",
+        "zh_CN": "媒体嗅探纯净度提升"
+      },
+      "description": {
+        "en": "Coordinated ad-blocking rules with media sniffing to automatically filter out ad-injected media noise and promotional iframes, reducing false positives in captured video and image lists.",
+        "zh_CN": "联动广告拦截规则自动屏蔽页面内嵌的广告媒体噪声与诱导跳转框架，显著降低音视频与图片嗅探列表中的误报率。"
+      }
+    }
+  ]
+}
