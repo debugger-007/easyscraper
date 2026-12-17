@@ -516,6 +516,7 @@ export const zh_CN: TranslationSchema = {
           { label: '网页导出 Excel', href: '/zh/guides/scrape-website-to-excel' },
           { label: 'M3U8 视频下载', href: '/zh/guides/download-m3u8-video-chrome' },
           { label: 'Blob 视频下载', href: '/zh/guides/download-blob-video-chrome' },
+          { label: 'VDH 免伴侣平替', href: '/zh/guides/video-downloadhelper-alternative' },
           { label: '登录页数据采集', href: '/zh/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1905,6 +1906,63 @@ export const zh_CN: TranslationSchema = {
         ],
         ctaTitle: '100% 本地捕获并无损合并 Blob、HLS 与 DASH 视频',
         ctaDescription: '免费安装 Easy Web Scraper Chrome / Edge 扩展——免伴侣软件、无水印、零云端上传。',
+      },
+      'video-downloadhelper-alternative': {
+        slug: 'video-downloadhelper-alternative',
+        shortTitle: 'Video DownloadHelper 平替教程',
+        metaTitle: 'Video DownloadHelper 平替推荐 – 免装伴侣软件下载 M3U8',
+        metaDescription: '厌倦了 Video DownloadHelper 强制安装桌面伴侣软件、二维码水印或下载冷却限制？了解如何用 Easy Web Scraper 在 Chrome 内免伴侣软件本地无损合并 HLS/M3U8 与 DASH 视频。',
+        metaKeywords: 'video downloadhelper 平替, 免伴侣软件视频下载插件, chrome m3u8 无水印下载, video downloadhelper 替代方案, 浏览器视频嗅探插件',
+        pillBadge: '竞品平替与迁移指南',
+        title: '免装伴侣软件：2026 年最佳 Video DownloadHelper 平替方案',
+        summary: '如果您想在 Chrome 中下载 HLS (.m3u8)、MPEG-DASH (.mpd) 或网页内嵌 MP4 视频，却不想额外安装桌面 Companion App 伴侣软件，也不想忍受二维码水印或下载冷却限制，Easy Web Scraper 可直接基于浏览器原生 Web Workers 与 OPFS 在本地完成并发拉取、AES-128 解密与无损 MP4 合并。',
+        readingTime: '3 分钟阅读',
+        difficulty: '新手友好 · 零伴侣软件',
+        highlights: [
+          '无需安装任何外部桌面 Companion App、原生通信桥接或 FFmpeg 命令行',
+          '下载的 MP4 100% 干净无二维码水印，无强制 120 分钟冷却倒计时',
+          '内置 Omniclip Studio 本地无损视频剪辑，同时自带免代码网页采集导出 Excel/CSV',
+        ],
+        steps: [
+          {
+            title: '在 Chrome 或 Edge 中安装 Easy Web Scraper（免伴侣软件）',
+            description: '从 Chrome 网上应用店或 Microsoft Edge 加载项一键安装扩展。与 Video DownloadHelper 不同，您无需再额外下载 .exe / .dmg 桌面伴侣安装包或配置原生宿主权限。',
+            tip: '所有 HLS/DASH 分片拉取与 MP4 混流均直接在 Chromium 沙盒的 Web Workers 与 OPFS 中原生完成。',
+          },
+          {
+            title: '播放目标视频 2–3 秒以嗅探底层流清单',
+            description: '打开包含 HLS (.m3u8)、MPEG-DASH (.mpd)、Blob/MSE 或 MP4 视频的网页并点击播放，Easy Web Scraper 会实时被动捕获所有视频轨、清晰度与码率信息。',
+          },
+          {
+            title: '通过 OPFS 本地并发下载并无损合并（零水印）',
+            description: '打开视频嗅探面板，点击本地下载并合并。扩展会自动继承当前标签页登录态并发拉取分片，自动解密标准 AES-128 密钥，并将数据直写本地 OPFS 磁盘，大文件也不会内存崩溃。',
+            tip: '免费社区版每天提供 3 次无水印导出（数据与媒体共享），升级 Pro 即可无限次导出。',
+          },
+          {
+            title: '直接保存无损 MP4 或用 Omniclip Studio 本地剪辑',
+            description: '合并后的无损 MP4 可直接保存到本地下载文件夹；如需截取片段，也可直接在内置的 Omniclip Studio（Pro）中本地裁剪起止时间与画面。',
+          },
+        ],
+        faqs: [
+          {
+            q: '为什么 Video DownloadHelper 需要伴侣软件，而 Easy Web Scraper 不需要？',
+            a: 'Video DownloadHelper 依赖外部桌面端 FFmpeg 伴侣程序来做流媒体混流；而 Easy Web Scraper 直接利用 Chrome 原生的 Web Workers 与 Origin Private File System (OPFS) 在浏览器内部完成分片并发下载、AES-128 解密与无损 MP4 容器封装。',
+          },
+          {
+            q: 'Easy Web Scraper 会给下载的视频加二维码水印或限制下载冷却时间吗？',
+            a: '绝不会。所有导出的 MP4 均 100% 干净无水印。免费社区版每日提供 3 次完整导出，无冷却倒计时；升级 Pro 后可解锁无限次导出与批量打包。',
+          },
+          {
+            q: '支持嗅探和下载哪些视频协议与格式？',
+            a: '全面支持 HLS (.m3u8)、MPEG-DASH (.mpd)、AES-128 加密流、Blob/MSE 内存缓冲流、TS 切片、直链 MP4/WebM/音频以及网页图片批量抓取。',
+          },
+          {
+            q: '除了视频下载，Easy Web Scraper 还能做什么？',
+            a: '它还内置完整的免代码可视化网页数据采集器，可直接点选表格、商品列表、自动翻页与无限滚动页面，并 100% 本地导出为 Excel (.xlsx)、CSV 或 JSON。',
+          },
+        ],
+        ctaTitle: '告别桌面伴侣软件——直接在 Chrome 内无损嗅探合并视频',
+        ctaDescription: '立即切换 Easy Web Scraper，享受无水印 HLS/M3U8 & DASH 下载与免代码 Excel 网页采集。',
       },
     },
   },

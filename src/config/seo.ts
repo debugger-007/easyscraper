@@ -157,6 +157,7 @@ export type GuideSlug =
   | 'download-m3u8-video-chrome'
   | 'scrape-behind-login-chrome'
   | 'download-blob-video-chrome'
+  | 'video-downloadhelper-alternative'
 
 export function isGuideSlug(slug: string): slug is GuideSlug {
   return Object.prototype.hasOwnProperty.call(i18n.getDictionary('en').guides.items, slug)

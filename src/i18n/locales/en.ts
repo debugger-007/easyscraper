@@ -516,6 +516,7 @@ export const en: LocaleDictionary = {
           { label: 'Scrape to Excel', href: '/guides/scrape-website-to-excel' },
           { label: 'Download M3U8 Video', href: '/guides/download-m3u8-video-chrome' },
           { label: 'Download Blob Video', href: '/guides/download-blob-video-chrome' },
+          { label: 'VDH Alternative Guide', href: '/guides/video-downloadhelper-alternative' },
           { label: 'Scrape Behind Login', href: '/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1905,6 +1906,63 @@ export const en: LocaleDictionary = {
         ],
         ctaTitle: 'Capture & Merge Blob, HLS & DASH Videos 100% Locally',
         ctaDescription: 'Install Easy Web Scraper free for Chrome or Edge—no desktop companion app, no watermarks, and zero cloud uploads.',
+      },
+      'video-downloadhelper-alternative': {
+        slug: 'video-downloadhelper-alternative',
+        shortTitle: 'Video DownloadHelper Alternative',
+        metaTitle: 'Video DownloadHelper Alternative – No Companion App (2026)',
+        metaDescription: 'Tired of Video DownloadHelper’s Companion App, QR watermarks, or download cooldowns? Switch to Easy Web Scraper to sniff and merge HLS/M3U8 & DASH videos 100% locally in Chrome.',
+        metaKeywords: 'video downloadhelper alternative, video downloadhelper without companion app, chrome video downloader no companion app, m3u8 downloader without watermark, best video sniffer chrome',
+        pillBadge: 'Alternative & Migration Guide',
+        title: 'Best Video DownloadHelper Alternative Without a Companion App (2026)',
+        summary: 'If you want to download HLS (.m3u8), MPEG-DASH (.mpd), or embedded MP4 videos in Chrome without installing an external desktop Companion App or dealing with QR-code watermarks, Easy Web Scraper handles concurrent segment downloading, AES-128 decryption, and lossless MP4 remuxing 100% inside the browser via OPFS.',
+        readingTime: '3 min read',
+        difficulty: 'Beginner · Zero Companion App',
+        highlights: [
+          'Zero external desktop Companion App, native messaging host, or FFmpeg binary required',
+          'No QR-code watermarks or forced 120-minute download cooldowns on HLS/DASH merges',
+          'Includes built-in Omniclip Studio lossless video trimmer plus visual Excel/CSV web scraping',
+        ],
+        steps: [
+          {
+            title: 'Install Easy Web Scraper in Chrome or Edge (No Companion App)',
+            description: 'Add Easy Web Scraper from the Chrome Web Store or Microsoft Edge Add-ons in one click. Unlike Video DownloadHelper, there is no secondary .exe/.dmg installer or native messaging bridge to configure.',
+            tip: 'All HLS/DASH segment fetching and MP4 muxing run natively inside Chromium Web Workers and OPFS.',
+          },
+          {
+            title: 'Play the target stream for 2–3 seconds to sniff the manifest',
+            description: 'Open any webpage with an embedded HLS (.m3u8), MPEG-DASH (.mpd), Blob/MSE, or MP4 video and press Play. Easy Web Scraper passively detects every video track, resolution, and bitrate in real time.',
+          },
+          {
+            title: 'Download & merge segments locally via OPFS with zero watermarks',
+            description: 'Open the Video & Media Sniffer tab and click Download & Merge Locally. Easy Web Scraper downloads segments concurrently using your active browser session, decrypts standard AES-128 keys, and writes straight to OPFS disk storage without RAM crashes.',
+            tip: 'Free Community users get 3 daily exports across data & media with zero watermarks; Pro removes the daily cap.',
+          },
+          {
+            title: 'Save clean MP4 or trim clips in Omniclip Studio',
+            description: 'Export the lossless remuxed MP4 directly to your Downloads folder, or open it in Omniclip Studio (Pro) to trim timestamps and crop frames locally before saving.',
+          },
+        ],
+        faqs: [
+          {
+            q: 'Why does Video DownloadHelper require a Companion App, and why doesn’t Easy Web Scraper?',
+            a: 'Video DownloadHelper offloads HLS/DASH stream merging to an external native FFmpeg Companion App outside the browser. Easy Web Scraper performs concurrent segment downloading, AES-128 decryption, and lossless MP4 container remuxing natively inside Chrome using Web Workers and the Origin Private File System (OPFS).',
+          },
+          {
+            q: 'Does Easy Web Scraper add QR-code watermarks or force download cooldowns?',
+            a: 'Never. Every downloaded MP4 is 100% clean with zero watermarks. The Free Community tier includes 3 clean exports per day with no cooldown timers between normal runs, and Pro unlocks unlimited daily exports.',
+          },
+          {
+            q: 'Which video formats and streams does Easy Web Scraper support?',
+            a: 'Easy Web Scraper supports HLS (.m3u8), MPEG-DASH (.mpd), AES-128 encrypted streams, Blob/MSE live buffers, TS chunks, and direct MP4/WebM/audio files—plus batch webpage image extraction.',
+          },
+          {
+            q: 'What else do I get besides video downloading?',
+            a: 'Easy Web Scraper also includes a full no-code visual web data scraper that extracts tables, product catalogs, auto-pagination, and infinite scroll feeds directly into Excel (.xlsx), CSV, or JSON—100% locally.',
+          },
+        ],
+        ctaTitle: 'Ditch the Companion App — Sniff & Merge Videos Inside Chrome',
+        ctaDescription: 'Switch to Easy Web Scraper for clean, watermark-free HLS/M3U8 & DASH downloads plus no-code Excel scraping.',
       },
     },
   },
