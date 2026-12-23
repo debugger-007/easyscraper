@@ -517,6 +517,7 @@ export const zh_CN: TranslationSchema = {
           { label: 'M3U8 视频下载', href: '/zh/guides/download-m3u8-video-chrome' },
           { label: 'Blob 视频下载', href: '/zh/guides/download-blob-video-chrome' },
           { label: 'VDH 免伴侣平替', href: '/zh/guides/video-downloadhelper-alternative' },
+          { label: 'Instant Data Scraper 平替', href: '/zh/guides/instant-data-scraper-alternative' },
           { label: '登录页数据采集', href: '/zh/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1963,6 +1964,64 @@ export const zh_CN: TranslationSchema = {
         ],
         ctaTitle: '告别桌面伴侣软件——直接在 Chrome 内无损嗅探合并视频',
         ctaDescription: '立即切换 Easy Web Scraper，享受无水印 HLS/M3U8 & DASH 下载与免代码 Excel 网页采集。',
+      },
+      'instant-data-scraper-alternative': {
+        slug: 'instant-data-scraper-alternative',
+        shortTitle: 'Instant Data Scraper 平替教程',
+        metaTitle: 'Instant Data Scraper 平替推荐 – 免费本地网页采集插件',
+        metaDescription: '觉得 Instant Data Scraper 不够用？试试 Easy Web Scraper：免费免代码，支持可视化选字段、自动翻页、无限滚动、详情页采集，并在本地导出 Excel/CSV/JSON。',
+        metaKeywords: 'instant data scraper 平替, instant data scraper 替代方案, 免费网页采集插件, chrome 网页数据抓取导出 excel, 免代码爬虫插件',
+        pillBadge: '竞品平替与迁移指南',
+        title: '2026 年最佳 Instant Data Scraper 平替：免费、100% 本地运行的 Chrome 采集插件',
+        summary: 'Instant Data Scraper 适合快速抓取单个表格，但当你需要自定义多字段点选、详情页采集、无限滚动、可重复导出，甚至视频嗅探时就力不从心了。Easy Web Scraper 保留一键免代码、100% 本地运行的使用习惯，并新增可视化元素选择、自动翻页、子页面提取与 Excel/CSV/JSON 导出，全程无需上传 Cookie。',
+        readingTime: '3 分钟阅读',
+        difficulty: '新手友好 · 免代码',
+        highlights: [
+          '保留 Instant Data Scraper 免费、本地、免注册的使用习惯',
+          '新增可视化字段点选、无限滚动与详情页（子页面）采集',
+          '本地导出 Excel (.xlsx)、CSV、JSON，并内置 HLS/M3U8 视频嗅探',
+        ],
+        steps: [
+          {
+            title: '从 Chrome 或 Edge 商店安装 Easy Web Scraper',
+            description: '一键添加 Manifest V3 扩展。与 Instant Data Scraper 一样，无需注册账号、API Key 或信用卡，所有操作都在您自己的浏览器内完成。',
+            tip: '把图标固定到工具栏，任何标签页都能一键启动采集。',
+          },
+          {
+            title: '打开页面并点选需要的字段',
+            description: '点击扩展图标后，悬停并点击标题、价格、链接或单元格。启发式引擎会自动高亮页面中所有同类卡片，并允许您逐个字段添加或重命名列，而不是只能猜一个表格。',
+            tip: '继续点击同一卡片内的图片链接、评分、详情页链接等元素，即可自动生成更多整洁的列。',
+          },
+          {
+            title: '开启自动翻页、无限滚动或详情页采集',
+            description: '选择“下一页”按钮或开启无限滚动即可采集全部页面，也可以进一步进入每条记录的详情页提取字段，并自动去重。',
+            tip: '为页面之间设置 1–2 秒自然延迟，让动态价格与图片加载完整。',
+          },
+          {
+            title: '在本地导出 Excel、CSV 或 JSON',
+            description: '预览实时表格后，一键导出 Excel (.xlsx)、CSV 或 JSON。文件通过 SheetJS 在本地生成，无云端中转，也不上传 Cookie。',
+          },
+        ],
+        faqs: [
+          {
+            q: 'Instant Data Scraper 最好的免费平替是什么？',
+            a: 'Easy Web Scraper 是免费的免代码 Chrome / Edge 扩展：保留 Instant Data Scraper 一键、本地运行的使用方式，并新增可视化多字段选择、自动翻页、无限滚动、详情页采集和本地 Excel/CSV/JSON 导出。',
+          },
+          {
+            q: '为什么要从 Instant Data Scraper 切换？',
+            a: '当自动识别选错表格、需要选择指定字段、采集详情页、处理无限滚动，或希望使用持续维护且同时支持 HLS/M3U8 视频嗅探的 Manifest V3 扩展时，就适合切换。',
+          },
+          {
+            q: 'Easy Web Scraper 免费吗？我的数据会被上传吗？',
+            a: '免费社区版永久免费，不限采集次数，每天 3 次导出。所有采集数据与 Cookie 都保存在您本机的 IndexedDB 与 OPFS 中，不会发送到任何云端服务器。',
+          },
+          {
+            q: '可以采集需要登录才能访问的页面吗？',
+            a: '可以。因为扩展运行在您已登录的浏览器标签页内，只要 Chrome 或 Edge 能打开的页面都能采集，无需导出会话 Cookie 或密码。',
+          },
+        ],
+        ctaTitle: '30 秒从 Instant Data Scraper 升级到更强的本地采集',
+        ctaDescription: '免费安装 Easy Web Scraper Chrome / Edge 扩展——免代码、免注册，数据零上传。',
       },
     },
   },

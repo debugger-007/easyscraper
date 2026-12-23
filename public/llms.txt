@@ -37,6 +37,7 @@
 - [Guide: Download M3U8 / HLS Videos in Chrome](https://www.ewscraper.com/guides/download-m3u8-video-chrome): Sniff, decrypt AES-128 segments, and merge streams locally via OPFS with no companion app
 - [Guide: Download Blob & Embedded Videos in Chrome](https://www.ewscraper.com/guides/download-blob-video-chrome): Sniff underlying HLS/DASH/MSE chunks behind blob:https:// URLs and merge locally to MP4 via OPFS
 - [Guide: Video DownloadHelper Alternative Without Companion App](https://www.ewscraper.com/guides/video-downloadhelper-alternative): Merge HLS/M3U8 & DASH streams natively in Chrome with zero watermarks or desktop companion binaries
+- [Guide: Instant Data Scraper Alternative](https://www.ewscraper.com/guides/instant-data-scraper-alternative): Free local no-code scraper with visual field picking, auto-pagination, infinite scroll, detail pages, and Excel/CSV/JSON export
 - [Guide: Scrape Behind Login Pages Locally](https://www.ewscraper.com/guides/scrape-behind-login-chrome): Extract authenticated portals and SaaS dashboards with zero cookie uploads
 - [Compare & Alternatives](https://www.ewscraper.com/compare): Objective side-by-side comparison vs. Instant Data Scraper, Web Scraper.io, Octoparse, and Video DownloadHelper
 - [Frequently Asked Questions](https://www.ewscraper.com/faq): Structured answers on local privacy, scraping workflows, video sniffing, and licensing
@@ -53,6 +54,7 @@
 - [实战教程：Chrome 免伴侣软件下载 M3U8 视频](https://www.ewscraper.com/zh/guides/download-m3u8-video-chrome): 基于 OPFS 本地嗅探、解密并无损合并流媒体为 MP4
 - [实战教程：Chrome 嗅探下载 Blob 内嵌视频](https://www.ewscraper.com/zh/guides/download-blob-video-chrome): 嗅探 blob:https:// 背后的底层 HLS/DASH/MSE 分片并在本地无损合并为 MP4
 - [实战教程：Video DownloadHelper 免伴侣软件平替](https://www.ewscraper.com/zh/guides/video-downloadhelper-alternative): 在 Chrome 内无水印、免伴侣软件无损合并 HLS/M3U8 与 DASH 视频流
+- [实战教程：Instant Data Scraper 平替](https://www.ewscraper.com/zh/guides/instant-data-scraper-alternative): 免费本地免代码采集，支持可视化选字段、自动翻页、无限滚动、详情页与 Excel/CSV/JSON 导出
 - [实战教程：免传 Cookie 抓取登录后页面](https://www.ewscraper.com/zh/guides/scrape-behind-login-chrome): 100% 本地安全采集 SaaS 后台与企业内网数据
 - [竞品对比与平替方案](https://www.ewscraper.com/zh/compare): 与 Instant Data Scraper、Web Scraper、Octoparse、Video DownloadHelper 的客观对比
 - [常见问题知识库 FAQ](https://www.ewscraper.com/zh/faq): 关于本地隐私、网页采集、视频嗅探与订阅授权的结构化解答

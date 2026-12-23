@@ -517,6 +517,7 @@ export const en: LocaleDictionary = {
           { label: 'Download M3U8 Video', href: '/guides/download-m3u8-video-chrome' },
           { label: 'Download Blob Video', href: '/guides/download-blob-video-chrome' },
           { label: 'VDH Alternative Guide', href: '/guides/video-downloadhelper-alternative' },
+          { label: 'Instant Data Scraper Alternative', href: '/guides/instant-data-scraper-alternative' },
           { label: 'Scrape Behind Login', href: '/guides/scrape-behind-login-chrome' },
         ],
       },
@@ -1963,6 +1964,64 @@ export const en: LocaleDictionary = {
         ],
         ctaTitle: 'Ditch the Companion App — Sniff & Merge Videos Inside Chrome',
         ctaDescription: 'Switch to Easy Web Scraper for clean, watermark-free HLS/M3U8 & DASH downloads plus no-code Excel scraping.',
+      },
+      'instant-data-scraper-alternative': {
+        slug: 'instant-data-scraper-alternative',
+        shortTitle: 'Instant Data Scraper Alternative',
+        metaTitle: 'Instant Data Scraper Alternative – Free, Local & Pro-Ready',
+        metaDescription: 'Outgrown Instant Data Scraper? Switch to Easy Web Scraper for free no-code table scraping, auto-pagination, infinite scroll, detail pages, and local Excel/CSV/JSON export in Chrome.',
+        metaKeywords: 'instant data scraper alternative, instant data scraper chrome extension alternative, best free web scraper chrome, no-code scraper excel export, instant data scraper not working',
+        pillBadge: 'Alternative & Migration Guide',
+        title: 'Best Instant Data Scraper Alternative for Chrome (Free & 100% Local)',
+        summary: 'Instant Data Scraper is great for one quick table, but it stops short when you need multi-field point-and-click selection, detail-page scraping, infinite scroll, repeatable exports, or video capture. Easy Web Scraper keeps the same one-click, no-code, 100% local workflow and adds a visual element picker, auto-pagination, sub-page extraction, and Excel/CSV/JSON export without uploading cookies.',
+        readingTime: '3 min read',
+        difficulty: 'Beginner · No Code',
+        highlights: [
+          'Keeps the free, local, no-account workflow you already like in Instant Data Scraper',
+          'Adds visual field picking, infinite scroll, and detail-page (sub-page) extraction',
+          'Exports to Excel (.xlsx), CSV, and JSON locally—plus built-in HLS/M3U8 video sniffing',
+        ],
+        steps: [
+          {
+            title: 'Install Easy Web Scraper from the Chrome or Edge Web Store',
+            description: 'Add the Manifest V3 extension in one click. Like Instant Data Scraper, there is no account, API key, or credit card required, and everything runs inside your own browser.',
+            tip: 'Pin the icon to your toolbar so you can launch the scraper on any tab instantly.',
+          },
+          {
+            title: 'Open the page and pick the fields you need',
+            description: 'Click the extension icon, then hover and click any title, price, link, or cell. Instead of guessing a single table, the heuristic engine highlights every matching sibling card and lets you add or rename columns field by field.',
+            tip: 'Click extra elements inside the same card (image URL, rating, detail link) to add clean columns automatically.',
+          },
+          {
+            title: 'Turn on auto-pagination, infinite scroll, or detail-page scraping',
+            description: 'Select the Next button or enable infinite scroll to collect every page, and optionally follow each item link to extract fields from the detail page. Records are deduplicated automatically.',
+            tip: 'Use a natural 1–2 second delay between pages so dynamic prices and images finish rendering.',
+          },
+          {
+            title: 'Export to Excel, CSV, or JSON locally',
+            description: 'Review the live table, then export to Excel (.xlsx), CSV, or JSON. Files are generated locally via SheetJS—no cloud relay, no cookie uploads.',
+          },
+        ],
+        faqs: [
+          {
+            q: 'What is the best free alternative to Instant Data Scraper?',
+            a: 'Easy Web Scraper is a free, no-code Chrome and Edge extension that keeps the one-click local workflow of Instant Data Scraper and adds visual multi-field selection, auto-pagination, infinite scroll, detail-page scraping, and local Excel/CSV/JSON export.',
+          },
+          {
+            q: 'Why would I switch from Instant Data Scraper?',
+            a: 'Switch when auto-detection picks the wrong table, when you need to choose specific fields, scrape detail pages, handle infinite scroll, or want an actively maintained Manifest V3 extension that also sniffs HLS/M3U8 video streams.',
+          },
+          {
+            q: 'Is Easy Web Scraper free, and is my data uploaded anywhere?',
+            a: 'The Free Community tier is free forever with unlimited scraping runs and 3 exports per day. All scraped data and cookies stay on your device in IndexedDB and OPFS; nothing is sent to a cloud server.',
+          },
+          {
+            q: 'Can it scrape pages behind a login?',
+            a: 'Yes. Because it runs inside your own logged-in browser tab, any page you can open in Chrome or Edge can be scraped without exporting session cookies or passwords.',
+          },
+        ],
+        ctaTitle: 'Upgrade From Instant Data Scraper in 30 Seconds',
+        ctaDescription: 'Install Easy Web Scraper free for Chrome or Edge—no coding, no account, and zero data sent to external servers.',
       },
     },
   },
